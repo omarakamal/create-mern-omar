@@ -12,5 +12,8 @@
     "scaffold",
     "cli"
   ],
-  "description": "This is a generator for scaffolding MERN stack applications very quickly"
+  "description": "This is a generator for scaffolding MERN stack applications very quickly",
+  "dependencies": {
+    "@inquirer/prompts": "^8.1.0"
+  }
 }
