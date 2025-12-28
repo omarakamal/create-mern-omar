@@ -1,0 +1,16 @@
+{
+  "name": "create-mern-omar",
+  "version": "1.2.0",
+  "type": "module",
+  "bin": {
+    "create-mern-omar": "./index.js"
+  },
+  "keywords": [
+    "express",
+    "mongoose",
+    "generator",
+    "scaffold",
+    "cli"
+  ],
+  "description": "This is a generator for scaffolding MERN stack applications very quickly"
+}
